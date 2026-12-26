@@ -1,7 +1,3 @@
-# Author : Vrisha Aggarwal
-# Email : vrishaaggarw@umass.edu
-# Spire ID : 35494302
-
 # Inventory Management System
 
 # Imports required modules
